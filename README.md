@@ -1,10 +1,14 @@
 # DateTime Pattern Inferrer
 
+[**Open the official web tool →**](https://doc-weave-kit.github.io/tools/datetime-pattern-inferrer/) · [Doc Weave Kit website](https://doc-weave-kit.github.io/)
+
 Infer a Java date or timestamp pattern by feeding in samples from the same column or stream. The first value, `2026-05-12`, could mean May 12 or December 5. When the next value is `2026-07-26`, only the year-month-day order survives. The library targets Java 8 and has no runtime dependencies.
 
-## Offline web tool
+## Web tool (online and offline)
 
-Download [index.html](./index.html) using GitHub’s **Download raw file** button, then open the saved file in your browser. The page includes all JavaScript, styles, fonts and time-zone data and works offline. Enter one date per line and click **Infer patterns** to see candidate Java patterns. Blank lines are skipped. If a line conflicts with earlier samples, the page shows its line number and keeps the candidates for the accepted rows above it.
+Use the [online version on the Doc Weave Kit website](https://doc-weave-kit.github.io/tools/datetime-pattern-inferrer/). It processes date samples locally in your browser.
+
+For offline use, download [index.html](./index.html) using GitHub’s **Download raw file** button, then open the saved file in your browser. The page includes all JavaScript, styles, fonts and time-zone data and works offline. Enter one date per line and click **Infer patterns** to see candidate Java patterns. Blank lines are skipped. If a line conflicts with earlier samples, the page shows its line number and keeps the candidates for the accepted rows above it.
 
 ## Quick start
 
